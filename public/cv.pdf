@@ -1,0 +1,282 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
+>>
+endobj
+2 0 obj
+<<
+/Count 1
+/Kids [ 3 0 R ]
+/Type /Pages
+>>
+endobj
+3 0 obj
+<<
+/Annots [ 4 0 R 5 0 R 6 0 R ]
+/Contents 7 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 8 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
+endobj
+4 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057www\056linkedin\056com\057in\057muhammad\055nadhif\055nashrullah)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 46 715 87.58 733 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+5 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057dipp\05512)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 124 715 158.232 733 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+6 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057nadhif\056me)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 194 715 242.301 733 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+7 0 obj
+<<
+/Length 3756
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.13 .15 .17 rg
+BT /F2 34 Tf 40.8 TL ET
+BT 1 0 0 1 46 775 Tm (Muhammad Nadhif Nashrullah) Tj T* ET
+.04 .22 .45 rg
+BT /F3 15 Tf 18 TL ET
+BT 1 0 0 1 46 748 Tm (Data Scientist   /   Jakarta, Indonesia) Tj T* ET
+.04 .22 .45 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 46 720 Tm (LinkedIn) Tj T* ET
+.04 .22 .45 RG
+n 46 717 m 87.58 717 l S
+.04 .22 .45 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 124 720 Tm (GitHub) Tj T* ET
+.04 .22 .45 RG
+n 124 717 m 158.232 717 l S
+.04 .22 .45 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 194 720 Tm (nadhif.me) Tj T* ET
+.04 .22 .45 RG
+n 194 717 m 242.301 717 l S
+.32 .39 .46 RG
+n 46 691 m 549 691 l S
+.04 .22 .45 rg
+BT /F4 11 Tf 13.2 TL ET
+BT 1 0 0 1 46 672 Tm (01   EXPERIENCE) Tj T* ET
+.13 .15 .17 rg
+BT /F5 13 Tf 15.6 TL ET
+BT 1 0 0 1 46 639 Tm (Katalis AI  /  Data Scientist) Tj T* ET
+.04 .22 .45 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 462.84 639 Tm (Sep 2025 - Present) Tj T* ET
+.13 .15 .17 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 46 616 Tm (Contribute to BigQuery medallion models that precompute daily, weekly and monthly) Tj T* ET
+.13 .15 .17 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 46 600 Tm (marketplace sales and advertising metrics for e-commerce reporting.) Tj T* ET
+.13 .15 .17 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 46 573 Tm (Write SQL for partitioned and clustered tables, deduplicate records across sources,) Tj T* ET
+.13 .15 .17 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 46 557 Tm (check for missing dates and track budgets.) Tj T* ET
+.13 .15 .17 rg
+BT /F5 13 Tf 15.6 TL ET
+BT 1 0 0 1 46 521 Tm (Katalis AI  /  Data Science Intern) Tj T* ET
+.04 .22 .45 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 481.18 521 Tm (Jan - Aug 2025) Tj T* ET
+.13 .15 .17 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 46 498 Tm (Automated weekly and monthly reporting and built dashboards in Looker Studio.) Tj T* ET
+.32 .39 .46 RG
+n 46 465 m 549 465 l S
+.04 .22 .45 rg
+BT /F4 11 Tf 13.2 TL ET
+BT 1 0 0 1 46 446 Tm (02   EDUCATION & TRAINING) Tj T* ET
+.13 .15 .17 rg
+BT /F5 13 Tf 15.6 TL ET
+BT 1 0 0 1 46 413 Tm (Telkom University, Purwokerto Campus) Tj T* ET
+.04 .22 .45 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 477.86 413 Tm (November 2024) Tj T* ET
+.13 .15 .17 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 46 390 Tm (Informatics Engineering, S.Kom   /   GPA 3.88/4.00   /   Cum Laude) Tj T* ET
+.13 .15 .17 rg
+BT /F5 13 Tf 15.6 TL ET
+BT 1 0 0 1 46 354 Tm (Bangkit Academy) Tj T* ET
+.04 .22 .45 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 485.08 354 Tm (Feb - Jul 2023) Tj T* ET
+.13 .15 .17 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 46 331 Tm (Machine Learning) Tj T* ET
+.32 .39 .46 RG
+n 46 299 m 549 299 l S
+.04 .22 .45 rg
+BT /F4 11 Tf 13.2 TL ET
+BT 1 0 0 1 46 280 Tm (03   RESEARCH & PROJECTS) Tj T* ET
+.13 .15 .17 rg
+BT /F5 13 Tf 15.6 TL ET
+BT 1 0 0 1 46 247 Tm (Monthly forest fire potential in West Kalimantan) Tj T* ET
+.13 .15 .17 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 46 224 Tm (Used a long short-term memory \(LSTM\) model to predict monthly forest fire potential) Tj T* ET
+.13 .15 .17 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 46 208 Tm (in West Kalimantan, Indonesia, for my undergraduate thesis.) Tj T* ET
+.13 .15 .17 rg
+BT /F5 13 Tf 15.6 TL ET
+BT 1 0 0 1 46 172 Tm (ReCyclo) Tj T* ET
+.13 .15 .17 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 46 149 Tm (Contributed to a team machine learning project that identified waste types from images) Tj T* ET
+.13 .15 .17 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 46 133 Tm (to estimate their value.) Tj T* ET
+.32 .39 .46 RG
+n 46 102 m 549 102 l S
+.04 .22 .45 rg
+BT /F4 11 Tf 13.2 TL ET
+BT 1 0 0 1 46 83 Tm (04   TECHNICAL SKILLS) Tj T* ET
+.13 .15 .17 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 46 55 Tm (Python    /    SQL    /    BigQuery    /    Looker Studio    /    FastAPI    /    PostgreSQL    /    TensorFlow) Tj T* ET
+ 
+
+endstream
+endobj
+8 0 obj
+<<
+/F1 9 0 R
+/F2 10 0 R
+/F3 11 0 R
+/F4 12 0 R
+/F5 13 0 R
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Times-Roman
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/BaseFont /Times-Italic
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+12 0 obj
+<<
+/BaseFont /Courier-Bold
+/Encoding /WinAnsiEncoding
+/Name /F4
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+13 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F5
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+14 0 obj
+<<
+/Author (anonymous)
+/CreationDate (D\07220261229161346\05307\04700\047)
+/Creator (anonymous)
+/Keywords ()
+/ModDate (D\07220261229161346\05307\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (unspecified)
+/Title (Muhammad Nadhif Nashrullah \174 Data Scientist)
+/Trapped /False
+>>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000142 00000 n 
+0000000371 00000 n 
+0000000585 00000 n 
+0000000765 00000 n 
+0000000930 00000 n 
+0000004738 00000 n 
+0000004813 00000 n 
+0000004920 00000 n 
+0000005030 00000 n 
+0000005141 00000 n 
+0000005252 00000 n 
+0000005365 00000 n 
+trailer
+<<
+/Size 15
+/Root 1 0 R
+/Info 14 0 R
+/ID [ <6b2ce4b4ffc7e663db6561e9ab402424> <6b2ce4b4ffc7e663db6561e9ab402424> ]
+>>
+startxref
+5693
+%%EOF
