@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<link rel="stylesheet" href="/styles/portfolio.css">
+<script defer src="/scripts/portfolio.js"></script>
+<title>Making e-commerce metrics easier to trace | Nadhif</title>
+<meta name="description" content="How I used Medallion Architecture to trace marketplace sales and advertising metrics from reports back to source records.">
+<link rel="canonical" href="https://nadhif.me/work/medallion-architecture/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Making e-commerce metrics easier to trace | Nadhif">
+<meta property="og:description" content="How I used Medallion Architecture to trace marketplace sales and advertising metrics from reports back to source records.">
+<meta property="og:url" content="https://nadhif.me/work/medallion-architecture/">
+<meta property="og:image" content="https://nadhif.me/images/portfolio/portrait.jpg">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to main content</a>
+<header>
+<nav class="wrap" aria-label="Main">
+<a class="brand" href="/">Nadhif</a>
+<div class="links" id="menu">
+<a aria-current="location" href="/#work">Work</a><a href="/#experience">Experience</a><a href="/#about">About</a><a href="#contact">Contact</a>
+</div>
+<a class="btn" download="Muhammad_Nadhif_Nashrullah_CV.pdf" href="/public/cv.pdf">
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6"/></svg>Download CV</a>
+<button id="toggle" aria-label="Menu" aria-controls="menu" aria-expanded="false">
+<svg class="icon" viewBox="0 0 24 24"><path d="M1 5h22M1 12h22M1 19h22"/></svg>
+</button>
+</nav>
+</header>
+<main id="main" tabindex="-1">
+<article>
+<div class="prose">
+<a href="/#work">← Back to Featured Work</a>
+<div class="label">Professional · Medallion Architecture</div>
+<h1>Making e-commerce metrics easier to trace</h1>
+<p>When a report showed an unexpected zero, I wanted to know whether the source data showed zero too. Our backend calculated metrics directly from raw data, which made it hard to trace where a mismatch began.</p>
+<h2>How a figure reaches a report</h2>
+</div>
+<figure class="wrap">
+<div class="architecture">
+<small>Independent illustration · Synthetic data</small>
+<div class="horizontal"><svg viewBox="0 0 1080 416" role="img" aria-label="Daily marketplace sales summaries and advertising data pass through ingestion into BigQuery. Bronze stores raw reports. Silver cleans and standardizes sales and ads by platform. Gold sums ad spend by channel and date and joins it to sales for the same channel and date. Daily performance metrics feed both Looker Studio and the application backend." fill="#173f70" font-size="17" text-anchor="middle"><rect x="278" y="15" width="618" height="386" rx="7" fill="white" stroke="#3977bd" stroke-width="2"/><text x="587" y="46" font-weight="650">BigQuery</text><text x="80" y="82" font-weight="650">Sources</text><text x="220" y="82" font-weight="650">Ingestion</text><text x="349" y="82" font-weight="650">Bronze</text><text x="524" y="82" font-weight="650">Silver</text><text x="766" y="82" font-weight="650">Gold</text><text x="999" y="82" font-weight="650">Destinations</text><text x="80" y="135" font-weight="500">Daily</text><text x="80" y="155" font-weight="500">marketplace</text><text x="80" y="175" font-weight="500">sales summaries</text><path d="M160 149H197l-6 -5m6 5-6 5" stroke="#2666ac" fill="none" stroke-width="2" stroke-linejoin="round"/><path d="M205 137l13 12-13 12m16-24 13 12-13 12" stroke="#2666ac" fill="none" stroke-width="2" stroke-linejoin="round"/><path d="M244 149H294l-6 -5m6 5-6 5" stroke="#2666ac" fill="none" stroke-width="2" stroke-linejoin="round"/><text x="349" y="145" font-weight="500">Raw sales</text><text x="349" y="165" font-weight="500">reports</text><path d="M401 149H444l-6 -5m6 5-6 5" stroke="#2666ac" fill="none" stroke-width="2" stroke-linejoin="round"/><text x="524" y="135" font-weight="500">Cleaned and</text><text x="524" y="155" font-weight="500">standardized</text><text x="524" y="175" font-weight="500">sales by platform</text><text x="80" y="321" font-weight="500">Advertising</text><text x="80" y="341" font-weight="500">platforms</text><path d="M160 325H197l-6 -5m6 5-6 5" stroke="#2666ac" fill="none" stroke-width="2" stroke-linejoin="round"/><path d="M205 313l13 12-13 12m16-24 13 12-13 12" stroke="#2666ac" fill="none" stroke-width="2" stroke-linejoin="round"/><path d="M244 325H294l-6 -5m6 5-6 5" stroke="#2666ac" fill="none" stroke-width="2" stroke-linejoin="round"/><text x="349" y="321" font-weight="500">Raw ad</text><text x="349" y="341" font-weight="500">reports</text><path d="M401 325H444l-6 -5m6 5-6 5" stroke="#2666ac" fill="none" stroke-width="2" stroke-linejoin="round"/><text x="524" y="311" font-weight="500">Cleaned and</text><text x="524" y="331" font-weight="500">standardized</text><text x="524" y="351" font-weight="500">ads by platform</text><path d="M601 325H660l-6 -5m6 5-6 5" stroke="#2666ac" fill="none" stroke-width="2" stroke-linejoin="round"/><text x="766" y="311" font-weight="500">Sum ad spend</text><text x="766" y="331" font-weight="500">by channel</text><text x="766" y="351" font-weight="500">and date</text><path d="M601 149H625V237" stroke="#2666ac" fill="none" stroke-width="2" stroke-linejoin="round"/><path d="M625 237H686l-6 -5m6 5-6 5" stroke="#2666ac" fill="none" stroke-width="2" stroke-linejoin="round"/><path d="M770 286V266l-5 6m5-6 5 6" stroke="#2666ac" fill="none" stroke-width="2" stroke-linejoin="round"/><text x="770" y="233" font-weight="500">Join to sales by</text><text x="770" y="253" font-weight="500">channel and date</text><path d="M770 213V193l-5 6m5-6 5 6" stroke="#2666ac" fill="none" stroke-width="2" stroke-linejoin="round"/><path d="M755 160h30v7h-30Z" stroke="#245791" fill="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M755 168h30v7h-30Z" stroke="#245791" fill="#b6d8ff" stroke-width="2" stroke-linejoin="round"/><path d="M755 176h30v7h-30Z" stroke="#245791" fill="#72adf2" stroke-width="2" stroke-linejoin="round"/><text x="770" y="119" font-weight="650">Daily performance</text><text x="770" y="139" font-weight="650">metrics</text><path d="M788 169H917V149M917 169V325" stroke="#2666ac" fill="none" stroke-width="2" stroke-linejoin="round"/><path d="M917 149H934l-6 -5m6 5-6 5" stroke="#2666ac" fill="none" stroke-width="2" stroke-linejoin="round"/><text x="1005" y="155" font-weight="650">Looker Studio</text><path d="M917 325H934l-6 -5m6 5-6 5" stroke="#2666ac" fill="none" stroke-width="2" stroke-linejoin="round"/><text x="1005" y="321" font-weight="650">Application</text><text x="1005" y="341" font-weight="650">backend</text></svg></div>
+<div class="vertical">
+<div class="pair"><div class="source">Daily marketplace sales summaries</div><div class="source">Advertising platforms</div></div>
+<div class="pair"><div>↓ Ingestion</div><div>↓ Ingestion</div></div>
+<div class="boundary"><strong>BigQuery</strong>
+<b>Bronze</b>
+<div class="pair"><div>Raw sales reports<span>↓</span></div><div>Raw ad reports<span>↓</span></div></div>
+<b>Silver</b>
+<span>Cleaned and standardized by platform</span>
+<div class="pair"><div>Sales<span>↓</span></div><div>Ads<span>↓</span></div></div>
+<b>Gold</b>
+<div class="pair"><div>Sales</div><div>Sum ad spend by channel and date</div></div>
+<svg class="join" viewBox="0 0 150 34" aria-hidden="true"><path d="M2 1v15h146V1M75 16v15l-5-6m5 6 5-6" fill="none" stroke="#16549e" stroke-width="2"/></svg>
+<span>Join on channel and date</span><span>↓</span><strong>Daily performance metrics</strong></div>
+<svg class="join" viewBox="0 0 150 34" aria-hidden="true"><path d="M75 0V14H6V31l-5-6m5 6 5-6M75 14H144V31l-5-6m5 6 5-6" fill="none" stroke="#16549e" stroke-width="2"/></svg>
+<div class="pair"><b>Looker Studio</b><b>Application backend</b></div>
+</div>
+</div>
+<figcaption>In Gold, I sum ad spend by channel and date, then join those totals to the matching sales summaries.</figcaption>
+</figure>
+<div class="prose">
+<h2>Why I proposed a pipeline</h2>
+<p>After a conversation with someone outside the company, I proposed a Medallion Architecture to our technical team. I wanted the pipeline to calculate the metrics so the backend could read the results.</p>
+<p>The extra stages need maintenance, but they gave me places to check a figure before it reached the report.</p>
+<h2>What I built with the backend team</h2>
+<p>I designed the data models for each layer and wrote the scripts that transformed the data between them. The backend team helped deploy and host the pipeline in the cloud and set it up to run whenever new data arrived.</p>
+<h2>Where did that zero come from?</h2>
+<p>I could then trace a reported number back through the cleaned records to the original data. That made it easier for me to tell where a mismatch began and whether a zero was what I should expect.</p>
+<div class="example">
+<strong>Illustrative example · Reported spend: $0</strong>
+<div hidden class="row" role="group" aria-label="Source record">
+<button aria-pressed="true">Source shows $0</button>
+<button aria-pressed="false">Source row missing</button>
+</div>
+<p hidden aria-live="polite"></p>
+<div class="answers">
+<strong>Source shows $0</strong><p>A matching source record shows zero spend. That supports the reported figure.</p>
+<strong>Source row missing</strong><p>There’s no matching ad record for this channel and date. I’d check ingestion before treating the zero as real.</p>
+</div>
+</div>
+<div class="end"><a class="more" href="/work/forest-fire-forecasting/">Forecasting forest fire potential in West Kalimantan →</a>
+<div class="row"><a href="/#work">← Back to Featured Work</a><a href="#contact">Contact</a></div></div>
+</div>
+</article>
+</main>
+<footer tabindex="-1" id="contact">
+<h2>Contact</h2>
+<div class="foot"><a href="https://www.linkedin.com/in/muhammad-nadhif-nashrullah" target="_blank" rel="noopener noreferrer">Message me on LinkedIn ↗</a><a href="https://github.com/dipp-12" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.kaggle.com/muhammadnadhifn" target="_blank" rel="noopener noreferrer">Kaggle ↗</a></div>
+<div class="foot"><a href="#top">Back to top ↑</a></div>
+</footer>
+</body>
+</html>

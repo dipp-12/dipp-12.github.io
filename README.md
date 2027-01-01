@@ -1,13 +1,13 @@
 # Static portfolio
 
-## Local preview
+Serve the repository root locally with `python -m http.server 8000 --bind 127.0.0.1` and open [the homepage](http://127.0.0.1:8000/). Root-relative URLs require an HTTP preview.
 
-From the repository root, run `python -m http.server 8000 --bind 127.0.0.1` and open [localhost:8000](http://localhost:8000). The checked-in CSS and Bootstrap 5.3.1 bundle work without npm.
+## Verification
 
-## Styles
+Run `node --test tests/portfolio.test.mjs` and `node --check scripts/portfolio.js` from the root. No package installation is required.
 
-In a clean checkout with Node.js and npm, run `npm ci` to install Bootstrap and Dart Sass. Run `npm run build` to compile `styles/main.scss` to `styles/main.css` without a source map. Use `npm run watch` or its alias `npm run scss` to rebuild on changes.
+Check both case links and reload each nested URL directly. At desktop and phone widths, verify the diagrams, keyboard focus, menu dismissal, section offsets, CV download and both spend responses. Disable JavaScript and verify navigation and both explanations remain available.
 
 ## GitHub Pages
 
-In Settings → Pages, choose **Deploy from a branch**, select **main** and **/ (root)**, then save. Publish the compiled CSS and the contents of `vendor/` alongside `index.html`. This static deployment does not run npm. Rebuild the CSS locally before publishing SCSS changes.
+Deploy from the repository root with the existing CNAME. The three HTML documents use `styles/portfolio.css`, `scripts/portfolio.js`, `images/portfolio/` and `public/cv.pdf` directly. The Bootstrap and Sass pipeline, including `styles/main.scss`, is legacy and is not required to build or serve these pages.
